@@ -1,0 +1,14 @@
+# Core Google Drive dependencies
+google-api-python-client==2.108.0
+google-auth-httplib2==0.2.0
+google-auth-oauthlib==1.2.0
+
+# HTTP client
+httpx==0.25.2
+
+# RTF parsing
+striprtf==0.0.26
+
+# UI / progress
+rich==13.7.0
+loguru==0.7.2

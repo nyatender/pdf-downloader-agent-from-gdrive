@@ -194,7 +194,7 @@ As long as the file is shared with you, the script accesses it using your login.
 ### Step 4 — Download credentials.json
 - Click the **download** button (⬇) next to your OAuth client
 - Rename it to `credentials.json`
-- Save to: `pdf-downloader-agent/credentials/credentials.json`
+- Save to: `pdf-downloader-agent-from-gdrive/credentials/credentials.json`
 
 ### Step 5 — First Run (One-Time Browser Login)
 ```bash
@@ -211,7 +211,7 @@ python simple_downloader.py --rtf-file "DownloadedFiles/downloaded.rtf" --mode a
 ## Project Structure
 
 ```
-pdf-downloader-agent/
+pdf-downloader-agent-from-gdrive/
 │
 ├── simple_downloader.py          ← Main script (run this)
 ├── requirements.txt              ← Python dependencies

@@ -4,7 +4,7 @@
 
 ### Step 1: Install Dependencies
 ```bash
-cd pdf-downloader-agent
+cd pdf-downloader-agent-from-gdrive-from-gdrive
 pip install -r requirements.txt
 playwright install chromium
 ```
@@ -29,7 +29,7 @@ python simple_downloader.py --drive-url "YOUR_GOOGLE_DRIVE_RTF_URL"
 ## 📋 Project Structure
 
 ```
-pdf-downloader-agent/
+pdf-downloader-agent-from-gdrive-from-gdrive/
 ├── simple_downloader.py          ← Use this! One-file solution
 ├── requirements.txt              ← Dependencies
 ├── run.bat                        ← Windows launcher
@@ -135,7 +135,7 @@ chmod +x run.sh
 - Click the download button (⬇️) next to your OAuth 2.0 Client ID
 - It downloads `client_secret_*.json`
 - Rename to `credentials.json`
-- Move to: `pdf-downloader-agent/credentials/credentials.json`
+- Move to: `pdf-downloader-agent-from-gdrive-from-gdrive/credentials/credentials.json`
 
 ---
 
@@ -248,7 +248,7 @@ PDF Downloader Agent
 ✓ Download Complete!
 ============================================================
 Total: 18 | Successful: 18 | Failed: 0
-Saved to: C:\...\pdf-downloader-agent\downloads
+Saved to: C:\...\pdf-downloader-agent-from-gdrive-from-gdrive\downloads
 ```
 
 ---

@@ -126,7 +126,7 @@ For Playwright, capture the PDF response body or use the browser's download mech
 I would keep the project modular so that you can later add more automation capabilities.
 
 ```
-pdf-downloader-agent/
+pdf-downloader-agent-from-gdrive/
 │
 ├── app/
 │   ├── main.py
